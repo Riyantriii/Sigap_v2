@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Sigap</string>
+    <string name="btn_emergency">EMERGENCY</string>
+    <string name="msg_instruction">kirim pesan darurat</string>
+</resources>
